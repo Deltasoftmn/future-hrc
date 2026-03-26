@@ -15,16 +15,11 @@ const sourceSerif = Source_Serif_4({
 });
 
 export const metadata: Metadata = {
-  title: "future Human Resource Consulting llc",
-  description: "Хүний нөөцийн зөвлөх үйлчилгээ, сургалт, судалгаа.",
-  icons: {
-    icon: [
-      { url: "/favicon.svg", type: "image/svg+xml" },
-    ],
-    apple: [
-      { url: "/favicon.svg", type: "image/svg+xml" },
-    ],
+  title: {
+    default: "future Human Resource Consulting llc",
+    template: "%s | future HRC",
   },
+  description: "Хүний нөөцийн зөвлөх үйлчилгээ, сургалт, судалгаа.",
 };
 
 export default function RootLayout({
